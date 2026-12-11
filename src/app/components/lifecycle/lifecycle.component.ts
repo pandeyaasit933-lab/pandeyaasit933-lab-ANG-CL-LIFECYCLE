@@ -17,7 +17,8 @@ export class LifecycleComponent implements OnInit {
    * Here's a hint. get the current time with dateTimestampProvider.now(). This will be in milliseconds, but that's
    * good enough.
    */
-  ngOnInit(): void {
+  ngOnInit(): void {this.time = dateTimestampProvider.now();
+    this.time = dateTimestampProvider.now();
   }
 
   /**
@@ -25,7 +26,8 @@ export class LifecycleComponent implements OnInit {
    * unmounted
    * Here's a hint. You can cause an alert using the method alert("component destroyed!");
    */
-  ngOnDestroy() {
+  ngOnDestroy(): void{
+
   }
 
 }
