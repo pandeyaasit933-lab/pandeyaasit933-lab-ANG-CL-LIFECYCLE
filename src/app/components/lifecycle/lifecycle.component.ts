@@ -18,7 +18,7 @@ export class LifecycleComponent implements OnInit {
    * good enough.
    */
   ngOnInit(): void {this.time = dateTimestampProvider.now();
-    this.time = dateTimestampProvider.now();
+
   }
 
   /**
@@ -27,7 +27,7 @@ export class LifecycleComponent implements OnInit {
    * Here's a hint. You can cause an alert using the method alert("component destroyed!");
    */
   ngOnDestroy(): void{
-
+    alert("component destroyed!");
   }
 
 }
